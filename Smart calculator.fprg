@@ -1,0 +1,364 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Smart calculator"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-02 11:07:08 PM"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Tanlov" type="Integer" array="False" size=""/>
+            <output expression="&quot;Smart calculator:&quot;" newline="True"/>
+            <output expression="&quot;&quot;" newline="True"/>
+            <output expression="&quot;1. Oddiy amallar&quot;" newline="True"/>
+            <output expression="&quot;2. Matematik amallar&quot;" newline="True"/>
+            <output expression="&quot;3. Sonning turi&quot;" newline="True"/>
+            <output expression="&quot;4. Sonlarning yig'indisi&quot;" newline="True"/>
+            <output expression="&quot;0. Tugatish&quot;" newline="True"/>
+            <input variable="Tanlov"/>
+            <if expression="Tanlov == 0">
+                <then>
+                </then>
+                <else>
+                    <if expression="Tanlov == 1">
+                        <then>
+                            <declare name="Oddiy_amallar" type="Integer" array="False" size=""/>
+                            <declare name="Oddiy_amallar_1" type="Real" array="False" size=""/>
+                            <declare name="Oddiy_amallar_2" type="Real" array="False" size=""/>
+                            <output expression="&quot;&quot;" newline="True"/>
+                            <output expression="&quot;Oddiy amallar:&quot;" newline="True"/>
+                            <output expression="&quot;&quot;" newline="True"/>
+                            <output expression="&quot;1. Qo'shish&quot;" newline="True"/>
+                            <output expression="&quot;2. Ayirish&quot;" newline="True"/>
+                            <output expression="&quot;3. Ko'paytirish&quot;" newline="True"/>
+                            <output expression="&quot;4. Bo'lish&quot;" newline="True"/>
+                            <output expression="&quot;5. Qoldiqni topish&quot;" newline="True"/>
+                            <output expression="&quot;0. Tugatish&quot;" newline="True"/>
+                            <input variable="Oddiy_amallar"/>
+                            <if expression="Oddiy_amallar == 0">
+                                <then>
+                                </then>
+                                <else>
+                                    <if expression="Oddiy_amallar == 1">
+                                        <then>
+                                            <input variable="Oddiy_amallar_1"/>
+                                            <input variable="Oddiy_amallar_2"/>
+                                            <output expression="Oddiy_amallar_1+Oddiy_amallar_2" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="Oddiy_amallar == 2">
+                                                <then>
+                                                    <input variable="Oddiy_amallar_1"/>
+                                                    <input variable="Oddiy_amallar_2"/>
+                                                    <output expression="Oddiy_amallar_1-Oddiy_amallar_2" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="Oddiy_amallar == 3">
+                                                        <then>
+                                                            <input variable="Oddiy_amallar_1"/>
+                                                            <input variable="Oddiy_amallar_2"/>
+                                                            <output expression="Oddiy_amallar_1*Oddiy_amallar_2" newline="True"/>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="Oddiy_amallar == 4">
+                                                                <then>
+                                                                    <input variable="Oddiy_amallar_1"/>
+                                                                    <input variable="Oddiy_amallar_2"/>
+                                                                    <output expression="Oddiy_amallar_1/Oddiy_amallar_2" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="Oddiy_amallar == 5">
+                                                                        <then>
+                                                                            <input variable="Oddiy_amallar_1"/>
+                                                                            <input variable="Oddiy_amallar_2"/>
+                                                                            <output expression="Oddiy_amallar_1%Oddiy_amallar_2" newline="True"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <output expression="&quot;Iltimos, tanlov uchun berilgan sonlardan birini tanlang&quot;" newline="True"/>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <if expression="Tanlov == 2">
+                                <then>
+                                    <declare name="Matematik_amallar" type="Integer" array="False" size=""/>
+                                    <declare name="Matematik_amallar_1" type="Real" array="False" size=""/>
+                                    <declare name="Matematik_amallar_2" type="Real" array="False" size=""/>
+                                    <output expression="&quot;&quot;" newline="True"/>
+                                    <output expression="&quot;Matematik amallar:&quot;" newline="True"/>
+                                    <output expression="&quot;&quot;" newline="True"/>
+                                    <output expression="&quot;1. Kvadrat&quot;" newline="True"/>
+                                    <output expression="&quot;2. Kub&quot;" newline="True"/>
+                                    <output expression="&quot;3. Daraja&quot;" newline="True"/>
+                                    <output expression="&quot;4. Katta&quot;" newline="True"/>
+                                    <output expression="&quot;5. Kichkina&quot;" newline="True"/>
+                                    <output expression="&quot;0. Tugatish&quot;" newline="True"/>
+                                    <input variable="Matematik_amallar"/>
+                                    <if expression="Matematik_amallar == 0">
+                                        <then>
+                                        </then>
+                                        <else>
+                                            <if expression="Matematik_amallar == 1">
+                                                <then>
+                                                    <input variable="Matematik_amallar_1"/>
+                                                    <output expression="Matematik_amallar_1^2" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="Matematik_amallar == 2">
+                                                        <then>
+                                                            <input variable="Matematik_amallar_1"/>
+                                                            <output expression="Matematik_amallar_1^3" newline="True"/>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="Matematik_amallar == 3">
+                                                                <then>
+                                                                    <input variable="Matematik_amallar_1"/>
+                                                                    <input variable="Matematik_amallar_2"/>
+                                                                    <output expression="Matematik_amallar_1^Matematik_amallar_2" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="Matematik_amallar == 4">
+                                                                        <then>
+                                                                            <input variable="Matematik_amallar_1"/>
+                                                                            <input variable="Matematik_amallar_2"/>
+                                                                            <if expression="Matematik_amallar_1&gt;Matematik_amallar_2">
+                                                                                <then>
+                                                                                    <output expression="Matematik_amallar_1" newline="True"/>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <output expression="Matematik_amallar_2" newline="True"/>
+                                                                                </else>
+                                                                            </if>
+                                                                        </then>
+                                                                        <else>
+                                                                            <if expression="Matematik_amallar == 5">
+                                                                                <then>
+                                                                                    <input variable="Matematik_amallar_1"/>
+                                                                                    <input variable="Matematik_amallar_2"/>
+                                                                                    <if expression="Matematik_amallar_1&gt;Matematik_amallar_2">
+                                                                                        <then>
+                                                                                            <output expression="Matematik_amallar_2" newline="True"/>
+                                                                                        </then>
+                                                                                        <else>
+                                                                                            <output expression="Matematik_amallar_1" newline="True"/>
+                                                                                        </else>
+                                                                                    </if>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <output expression="&quot;Iltimos, tanlov uchun berilgan sonlardan birini tanlang&quot;" newline="True"/>
+                                                                                </else>
+                                                                            </if>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </then>
+                                <else>
+                                    <if expression="Tanlov == 3">
+                                        <then>
+                                            <declare name="Sonning_turi" type="Integer" array="False" size=""/>
+                                            <output expression="&quot;&quot;" newline="True"/>
+                                            <output expression="&quot;Sonning turi:&quot;" newline="True"/>
+                                            <output expression="&quot;&quot;" newline="True"/>
+                                            <output expression="&quot;1. Juft yoki toq&quot;" newline="True"/>
+                                            <output expression="&quot;2. Musbat, manfiy yoki 0&quot;" newline="True"/>
+                                            <output expression="&quot;3. Sonning songa bo'linishini aniqlash&quot;" newline="True"/>
+                                            <output expression="&quot;0. Tugatish&quot;" newline="True"/>
+                                            <input variable="Sonning_turi"/>
+                                            <if expression="Sonning_turi == 0">
+                                                <then>
+                                                </then>
+                                                <else>
+                                                    <if expression="Sonning_turi == 1">
+                                                        <then>
+                                                            <declare name="Juft_yoki_toq" type="Integer" array="False" size=""/>
+                                                            <input variable="Juft_yoki_toq"/>
+                                                            <if expression="Juft_yoki_toq%2 == 0">
+                                                                <then>
+                                                                    <output expression="&quot;Juft son&quot;" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <output expression="&quot;Toq son&quot;" newline="True"/>
+                                                                </else>
+                                                            </if>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="Sonning_turi == 2">
+                                                                <then>
+                                                                    <declare name="Musbat_yoki_manfiy" type="Real" array="False" size=""/>
+                                                                    <input variable="Musbat_yoki_manfiy"/>
+                                                                    <if expression="Musbat_yoki_manfiy&gt;0">
+                                                                        <then>
+                                                                            <output expression="&quot;Musbat son&quot;" newline="True"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <output expression="&quot;Manfiy son&quot;" newline="True"/>
+                                                                        </else>
+                                                                    </if>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="Sonning_turi == 3">
+                                                                        <then>
+                                                                            <declare name="sonning_songa_bolinishini_aniqlash" type="Integer" array="False" size=""/>
+                                                                            <declare name="sonning_songa_bolinishini_aniqlash_1" type="Integer" array="False" size=""/>
+                                                                            <declare name="sonning_songa_bolinishini_aniqlash_2" type="Integer" array="False" size=""/>
+                                                                            <declare name="sonning_songa_bolinishini_aniqlash_3" type="Integer" array="False" size=""/>
+                                                                            <output expression="&quot;&quot;" newline="True"/>
+                                                                            <output expression="&quot;Sonning songa bo'linishini aniqlash:&quot;" newline="True"/>
+                                                                            <output expression="&quot;&quot;" newline="True"/>
+                                                                            <output expression="&quot;1. 1 ta&quot;" newline="True"/>
+                                                                            <output expression="&quot;2. 2 ta&quot;" newline="True"/>
+                                                                            <output expression="&quot;0. Tugatish&quot;" newline="True"/>
+                                                                            <input variable="sonning_songa_bolinishini_aniqlash"/>
+                                                                            <if expression="sonning_songa_bolinishini_aniqlash == 0">
+                                                                                <then>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <if expression="sonning_songa_bolinishini_aniqlash == 1">
+                                                                                        <then>
+                                                                                            <input variable="sonning_songa_bolinishini_aniqlash_1"/>
+                                                                                            <input variable="sonning_songa_bolinishini_aniqlash_2"/>
+                                                                                            <if expression="sonning_songa_bolinishini_aniqlash_1%sonning_songa_bolinishini_aniqlash_2 == 0">
+                                                                                                <then>
+                                                                                                    <output expression="&quot;Qoldiqsiz bo'linadi&quot;" newline="True"/>
+                                                                                                </then>
+                                                                                                <else>
+                                                                                                    <output expression="&quot;Qoldiqsiz bo'linmaydi&quot;" newline="True"/>
+                                                                                                </else>
+                                                                                            </if>
+                                                                                        </then>
+                                                                                        <else>
+                                                                                            <if expression="sonning_songa_bolinishini_aniqlash == 2">
+                                                                                                <then>
+                                                                                                    <input variable="sonning_songa_bolinishini_aniqlash_1"/>
+                                                                                                    <input variable="sonning_songa_bolinishini_aniqlash_2"/>
+                                                                                                    <input variable="sonning_songa_bolinishini_aniqlash_3"/>
+                                                                                                    <if expression="sonning_songa_bolinishini_aniqlash_1%sonning_songa_bolinishini_aniqlash_2 == 0 AND sonning_songa_bolinishini_aniqlash_1%sonning_songa_bolinishini_aniqlash_3 == 0">
+                                                                                                        <then>
+                                                                                                            <output expression="&quot;Qoldiqsiz bo'linadi&quot;" newline="True"/>
+                                                                                                        </then>
+                                                                                                        <else>
+                                                                                                            <output expression="&quot;Qoldiqsiz bo'linmaydi&quot;" newline="True"/>
+                                                                                                        </else>
+                                                                                                    </if>
+                                                                                                </then>
+                                                                                                <else>
+                                                                                                    <output expression="&quot;Iltimos, tanlov uchun berilgan sonlardan birini tanlang&quot;" newline="True"/>
+                                                                                                </else>
+                                                                                            </if>
+                                                                                        </else>
+                                                                                    </if>
+                                                                                </else>
+                                                                            </if>
+                                                                        </then>
+                                                                        <else>
+                                                                            <output expression="&quot;Iltimos, tanlov uchun berilgan sonlardan birini tanlang&quot;" newline="True"/>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </then>
+                                        <else>
+                                            <if expression="Tanlov == 4">
+                                                <then>
+                                                    <declare name="Sonlarning_yigindisi" type="Integer" array="False" size=""/>
+                                                    <output expression="&quot;&quot;" newline="True"/>
+                                                    <output expression="&quot;Sonlarning yig'indisi:&quot;" newline="True"/>
+                                                    <output expression="&quot;&quot;" newline="True"/>
+                                                    <output expression="&quot;1. Barcha sonlar&quot;" newline="True"/>
+                                                    <output expression="&quot;2. Toq sonlar&quot;" newline="True"/>
+                                                    <output expression="&quot;3. Juft sonlar&quot;" newline="True"/>
+                                                    <output expression="&quot;0. Chiqish&quot;" newline="True"/>
+                                                    <input variable="Sonlarning_yigindisi"/>
+                                                    <declare name="Sonlarning_yigindisi_1" type="Integer" array="False" size=""/>
+                                                    <declare name="Sonlarning_yigindisi_2" type="Integer" array="False" size=""/>
+                                                    <declare name="Sonlarning_yigindisi_3" type="Integer" array="False" size=""/>
+                                                    <if expression="Sonlarning_yigindisi == 0">
+                                                        <then>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="Sonlarning_yigindisi == 1">
+                                                                <then>
+                                                                    <input variable="Sonlarning_yigindisi_1"/>
+                                                                    <output expression="Sonlarning_yigindisi_1*(Sonlarning_yigindisi_1+1)/2" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="Sonlarning_yigindisi == 2">
+                                                                        <then>
+                                                                            <input variable="Sonlarning_yigindisi_1"/>
+                                                                            <assign variable="Sonlarning_yigindisi_2" expression="0"/>
+                                                                            <for variable="Sonlarning_yigindisi_3" start="1" end="Sonlarning_yigindisi_1" direction="inc" step="1">
+                                                                                <if expression="Sonlarning_yigindisi_3%2=0">
+                                                                                    <then>
+                                                                                    </then>
+                                                                                    <else>
+                                                                                        <assign variable="Sonlarning_yigindisi_2" expression="Sonlarning_yigindisi_2 + Sonlarning_yigindisi_3"/>
+                                                                                    </else>
+                                                                                </if>
+                                                                            </for>
+                                                                            <output expression="Sonlarning_yigindisi_2" newline="True"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <if expression="Sonlarning_yigindisi == 3">
+                                                                                <then>
+                                                                                    <input variable="Sonlarning_yigindisi_1"/>
+                                                                                    <assign variable="sonning_songa_bolinishini_aniqlash_2" expression="0"/>
+                                                                                    <for variable="Sonlarning_yigindisi_3" start="1" end="Sonlarning_yigindisi_1" direction="inc" step="1">
+                                                                                        <if expression="Sonlarning_yigindisi_3%2=0">
+                                                                                            <then>
+                                                                                                <assign variable="Sonlarning_yigindisi_2" expression="Sonlarning_yigindisi_2 + Sonlarning_yigindisi_3"/>
+                                                                                            </then>
+                                                                                            <else>
+                                                                                            </else>
+                                                                                        </if>
+                                                                                    </for>
+                                                                                    <output expression="Sonlarning_yigindisi_2" newline="True"/>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <output expression="&quot;Iltimos, tanlov uchun berilgan sonlardan birini tanlang&quot;" newline="True"/>
+                                                                                </else>
+                                                                            </if>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </then>
+                                                <else>
+                                                    <output expression="&quot;Iltimos, tanlov uchun berilgan sonlardan birini tanlang&quot;" newline="True"/>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
